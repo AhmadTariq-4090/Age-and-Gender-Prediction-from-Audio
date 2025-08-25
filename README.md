@@ -6,7 +6,7 @@ Project to predict speaker age from audio recordings using acoustic feature extr
 Predict the age of speakers from audio recordings. This can power voice-based personalization, targeted advertising, and forensic analysis.
 
 ## Dataset
-- A dataset of audio recordings with age labels is used (not included in this repository).
+- A dataset of audio recordings with age labels is used (dataset link: https://drive.google.com/drive/folders/1MhNkCICs_ITLoEBZ9V3kCWNhgJDNOq8-?usp=sharing ).
 - The dataset contains a diverse range of speakers across ages and genders.
 - Audio files and the CSV metadata  should be placed locally according to the notebook configuration.
 
@@ -46,4 +46,5 @@ Use regression metrics (MSE, MAE, R^2) and visualize predictions vs actual ages.
 ## Assumptions
 - Audio sampling rate and preprocessing choices are configurable in the notebook.
 - Missing-value handling and scaling methods can be changed depending on dataset characteristics.
+
 
